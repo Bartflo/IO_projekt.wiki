@@ -1,1 +1,1 @@
-Welcome to the IO_projekt wiki!
+Inżynieria oprogramowania - projekt zaliczeniowy
