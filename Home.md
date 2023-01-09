@@ -1,19 +1,14 @@
-Inżynieria oprogramowania - projekt zaliczeniowy
-
-1. Skład grupy: Bartosz Kępa, Jakub Staszczak
-2. Temat projektu: System do przeprowadzania zaliczeń/egzaminów
-3. Rodzaj aplikacji: Webowa
-4. Języki programowania i użyte technologie: JavaScript z użyciem frameworku React, Nodejs, ExpressJS, MongoDb
-5. Podstawowe funkcjonalności: 
-* Tworzenie konta w aplikacji
-* Logowanie sie do aplikacji za pomocą wcześniej utworzenego konta
-* Utworzenie grupy osób zaliczających
-* Zarządzanie osobami w grupie
-* Dodawanie pytań do bazdy danych dla konkretnych przedmiotów
-* Wybór rodzaju przeprowadzenego zaliczenia
-* Wybór sposobu dobierania pytan(wybieranie reczne/losowanie z zakresu)
-* Dobór odpowiedniego systemu punktacji
-* Wybór progu zaliczeniowego
-* Automatyczne sprawdzenie odpowiedzi + ręczne sprawdzenie odpowiedzi
+1. Team: Bartosz Kępa, Jakub Staszczak
+2. Project topic: Quiz
+3. Type of application: Web application
+4. Programming languages: JavaScript with React framework, Nodejs, ExpressJS, MongoDb
+5. Basic functionalities: 
+* Creating account
+* Logging in to created account
+* Creating a group of people passing the course
+* Managing people in the group
+* Adding questions to the database
+* Selection of questions
+* Automatic answer check
 
 
